@@ -1,0 +1,9 @@
+# Python cache and local virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated project output
+reports/*.json
+reports/*.html
+!reports/.gitkeep

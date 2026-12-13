@@ -20,6 +20,7 @@ This project is an ongoing learning and development effort. Future versions will
   - multiple usernames from one source: 35 points;
   - changed practice file: 20 points.
 - Displays a readable terminal dashboard.
+- Generates a local HTML dashboard that opens in any browser.
 - Exports the current local incidents as a JSON report.
 - Includes a safe Demo/Evaluation Mode and automated tests.
 
@@ -90,6 +91,16 @@ Export the current local incidents to `reports/incident_report.json`:
 py -m school_cyberwatch report
 ```
 
+Open a local HTML dashboard in your default browser:
+
+```powershell
+py -m school_cyberwatch dashboard
+```
+
+The page is generated in your computer's temporary folder from the bundled
+fictional local data. It opens automatically, does not start a server, and
+does not connect to the internet.
+
 ## Tests
 
 Run all automated tests:
@@ -138,6 +149,5 @@ The temporary fictional files and report are removed when the demo ends.
 - Evaluate the tool with authorized school log data and strengthen security controls before real-world deployment.
 - Let a user choose clearly documented thresholds through configuration.
 - Add more fictional evaluation scenarios and measure false-positive results.
-- Add a simple local HTML view for the already-generated incident data.
 - Add CSV export alongside the existing JSON report.
 - Improve input validation and error messages for missing local sample files.

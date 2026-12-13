@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>School CyberWatch | Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1>School CyberWatch</h1>
+            <p>Defensive Security Monitoring System</p>
+        </div>
+        <span class="status">SYSTEM ONLINE</span>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Security Dashboard</h2>
+            <p>Monitor security events and file integrity.</p>
+        </section>
+
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Failed Logins</h3>
+                <p>{{ failed_logins }}</p>
+                <small>Login monitoring</small>
+            </div>
+
+            <div class="card">
+                <h3>Security Incidents</h3>
+                <p>{{ incidents }}</p>
+                <small>Detected incidents</small>
+            </div>
+
+            <div class="card">
+                <h3>Risk Level</h3>
+                <p class="risk">{{ risk }}</p>
+                <small>Current demonstration status</small>
+            </div>
+
+        </section>
+
+        <section class="monitoring">
+            <h2>Monitoring Modules</h2>
+
+            <div class="module">
+                <h3>Login Detection</h3>
+                <p>Monitor suspicious login activity.</p>
+            </div>
+
+            <div class="module">
+                <h3>File Integrity Monitoring</h3>
+                <p>Monitor changes to protected files.</p>
+            </div>
+
+            <div class="module">
+                <h3>Incident Reports</h3>
+                <p>Review generated security reports.</p>
+            </div>
+        </section>
+
+        <div class="notice">
+            Demonstration dashboard using sample data.
+            Not connected to live school systems.
+        </div>
+    </main>
+
+    <footer>
+        School CyberWatch | Defensive Security Project
+    </footer>
+
+</body>
+</html>
